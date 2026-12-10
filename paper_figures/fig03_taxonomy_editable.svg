@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="851.4pt" height="457.92pt" viewBox="0 0 851.4 457.92" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Two-level taxonomy of LiDAR point-cloud SOT</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Two-level taxonomy of LiDAR point-cloud SOT</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 457.92 
+L 851.4 457.92 
+L 851.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="panel_DIRECT_LiDAR_POINT_CLOUD_SOT">
+    <path d="M 23.382 92.0232 
+L 828.018 92.0232 
+Q 834.714 92.0232 834.714 85.3704 
+L 834.714 31.5936 
+Q 834.714 24.9408 828.018 24.9408 
+L 23.382 24.9408 
+Q 16.686 24.9408 16.686 31.5936 
+L 16.686 85.3704 
+Q 16.686 92.0232 23.382 92.0232 
+z
+" clip-path="url(#p34c2635f4c)" style="fill: #e8f0f8; stroke: #555555; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="panel_M_Similarity_matching">
+    <path d="M 31.752 216.7632 
+L 275.598 216.7632 
+Q 282.294 216.7632 282.294 210.1104 
+L 282.294 128.6136 
+Q 282.294 121.9608 275.598 121.9608 
+L 31.752 121.9608 
+Q 25.056 121.9608 25.056 128.6136 
+L 25.056 210.1104 
+Q 25.056 216.7632 31.752 216.7632 
+z
+" clip-path="url(#p34c2635f4c)" style="fill: #dde8f6; stroke: #555555; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="panel_T_Inter_frame_motion">
+    <path d="M 303.498 216.7632 
+L 547.344 216.7632 
+Q 554.04 216.7632 554.04 210.1104 
+L 554.04 128.6136 
+Q 554.04 121.9608 547.344 121.9608 
+L 303.498 121.9608 
+Q 296.802 121.9608 296.802 128.6136 
+L 296.802 210.1104 
+Q 296.802 216.7632 303.498 216.7632 
+z
+" clip-path="url(#p34c2635f4c)" style="fill: #e2efda; stroke: #555555; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="panel_H_Hybrid_modeling">
+    <path d="M 575.802 216.7632 
+L 819.648 216.7632 
+Q 826.344 216.7632 826.344 210.1104 
+L 826.344 128.6136 
+Q 826.344 121.9608 819.648 121.9608 
+L 575.802 121.9608 
+Q 569.106 121.9608 569.106 128.6136 
+L 569.106 210.1104 
+Q 569.106 216.7632 575.802 216.7632 
+z
+" clip-path="url(#p34c2635f4c)" style="fill: #fce4d6; stroke: #555555; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="panel_Representation">
+    <path d="M 23.382 347.0472 
+L 168.462 347.0472 
+Q 175.158 347.0472 175.158 340.3944 
+L 175.158 272.7576 
+Q 175.158 266.1048 168.462 266.1048 
+L 23.382 266.1048 
+Q 16.686 266.1048 16.686 272.7576 
+L 16.686 340.3944 
+Q 16.686 347.0472 23.382 347.0472 
+z
+" clip-path="url(#p34c2635f4c)" style="fill: #f1f1f1; stroke: #555555; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="panel_Interaction">
+    <path d="M 187.434 347.0472 
+L 332.514 347.0472 
+Q 339.21 347.0472 339.21 340.3944 
+L 339.21 272.7576 
+Q 339.21 266.1048 332.514 266.1048 
+L 187.434 266.1048 
+Q 180.738 266.1048 180.738 272.7576 
+L 180.738 340.3944 
+Q 180.738 347.0472 187.434 347.0472 
+z
+" clip-path="url(#p34c2635f4c)" style="fill: #f1f1f1; stroke: #555555; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="panel_Temporal_state">
+    <path d="M 351.486 347.0472 
+L 496.566 347.0472 
+Q 503.262 347.0472 503.262 340.3944 
+L 503.262 272.7576 
+Q 503.262 266.1048 496.566 266.1048 
+L 351.486 266.1048 
+Q 344.79 266.1048 344.79 272.7576 
+L 344.79 340.3944 
+Q 344.79 347.0472 351.486 347.0472 
+z
+" clip-path="url(#p34c2635f4c)" style="fill: #f1f1f1; stroke: #555555; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="panel_Sensors_and_scope">
+    <path d="M 515.538 347.0472 
+L 660.618 347.0472 
+Q 667.314 347.0472 667.314 340.3944 
+L 667.314 272.7576 
+Q 667.314 266.1048 660.618 266.1048 
+L 515.538 266.1048 
+Q 508.842 266.1048 508.842 272.7576 
+L 508.842 340.3944 
+Q 508.842 347.0472 515.538 347.0472 
+z
+" clip-path="url(#p34c2635f4c)" style="fill: #f1f1f1; stroke: #555555; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="panel_Deployment">
+    <path d="M 679.59 347.0472 
+L 824.67 347.0472 
+Q 831.366 347.0472 831.366 340.3944 
+L 831.366 272.7576 
+Q 831.366 266.1048 824.67 266.1048 
+L 679.59 266.1048 
+Q 672.894 266.1048 672.894 272.7576 
+L 672.894 340.3944 
+Q 672.894 347.0472 679.59 347.0472 
+z
+" clip-path="url(#p34c2635f4c)" style="fill: #f1f1f1; stroke: #555555; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="panel_OUTSIDE_DIRECT_LiDAR_SOT">
+    <path d="M 48.492 438.5232 
+L 802.908 438.5232 
+Q 809.604 438.5232 809.604 431.8704 
+L 809.604 380.8656 
+Q 809.604 374.2128 802.908 374.2128 
+L 48.492 374.2128 
+Q 41.796 374.2128 41.796 380.8656 
+L 41.796 431.8704 
+Q 41.796 438.5232 48.492 438.5232 
+z
+" clip-path="url(#p34c2635f4c)" style="fill: #fff2cc; stroke: #555555; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="title_DIRECT_LiDAR_POINT_CLOUD_SOT">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="425.7" y="47.313532" transform="rotate(-0 425.7 47.313532)">DIRECT LiDAR POINT-CLOUD SOT</text>
+   </g>
+   <g id="body_DIRECT_LiDAR_POINT_CLOUD_SOT">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="425.7" y="68.254535" transform="rotate(-0 425.7 68.254535)">One primary decision mechanism + any number of non-exclusive attributes</text>
+   </g>
+   <g id="title_M_Similarity_matching">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="153.675" y="152.095132" transform="rotate(-0 153.675 152.095132)">M: Similarity matching</text>
+   </g>
+   <g id="body_M_Similarity_matching">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(75.701563 168.642329)">SC3D, P2B, BAT, PTTR, CXTrack</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(61.380469 182.183735)">M3SOT, PillarTrack, OST, TrackAny3D</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(51.28125 196.642329)">SiamCUT, UniKPT, versatile Transformers</text>
+   </g>
+   <g id="title_T_Inter_frame_motion">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="425.421" y="152.095132" transform="rotate(-0 425.421 152.095132)">T: Inter-frame motion</text>
+   </g>
+   <g id="body_T_Inter_frame_motion">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(347.756937 168.642329)">M2-Track, BEVTrack, VoxelTrack</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(352.95225 182.183735)">P2P, FocusTrack, SeqTrack3D</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(348.849906 197.152485)">MoCUT uses a motion decision</text>
+   </g>
+   <g id="title_H_Hybrid_modeling">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="697.725" y="152.095132" transform="rotate(-0 697.725 152.095132)">H: Hybrid modeling</text>
+   </g>
+   <g id="body_H_Hybrid_modeling">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(613.344531 168.642329)">MTM, SiamMo, CMM, StreamTrack</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(592.801563 182.183735)">PointRePar-CU (motion + relation parsing)</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(566.496094 196.183735)">Both correspondence and motion affect the decision</text>
+   </g>
+   <g id="patch_2">
+    <path d="M 152.28 119.963011 
+Q 152.28 118.633333 152.28 118.421688 
+" style="fill: none; stroke: #555555; stroke-linecap: round"/>
+    <path d="M 150.28 122.421688 
+L 152.28 118.421688 
+L 154.28 122.421688 
+z
+" style="fill: #555555; stroke: #555555; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 425.7 119.963011 
+Q 425.7 118.633333 425.7 118.421688 
+" style="fill: none; stroke: #555555; stroke-linecap: round"/>
+    <path d="M 423.7 122.421688 
+L 425.7 118.421688 
+L 427.7 122.421688 
+z
+" style="fill: #555555; stroke: #555555; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 699.12 119.963011 
+Q 699.12 118.633333 699.12 118.421688 
+" style="fill: none; stroke: #555555; stroke-linecap: round"/>
+    <path d="M 697.12 122.421688 
+L 699.12 118.421688 
+L 701.12 122.421688 
+z
+" style="fill: #555555; stroke: #555555; stroke-linecap: round"/>
+   </g>
+   <g id="title_Representation">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="95.922" y="292.358332" transform="rotate(-0 95.922 292.358332)">Representation</text>
+   </g>
+   <g id="body_Representation">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(45.672781 310.873135)">point / graph / voxel</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(68.588406 324.873135)">pillar / BEV</text>
+   </g>
+   <g id="title_Interaction">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="259.974" y="292.358332" transform="rotate(-0 259.974 292.358332)">Interaction</text>
+   </g>
+   <g id="body_Interaction">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(205.475562 311.448916)">attention / correlation</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(197.95525 325.29501)">one-stream / two-stream</text>
+   </g>
+   <g id="title_Temporal_state">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="424.026" y="292.358332" transform="rotate(-0 424.026 292.358332)">Temporal state</text>
+   </g>
+   <g id="body_Temporal_state">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(375.701 310.873135)">template / memory</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(373.186937 324.719229)">sequence / recovery</text>
+   </g>
+   <g id="title_Sensors_and_scope">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="588.078" y="292.358332" transform="rotate(-0 588.078 292.358332)">Sensors and scope</text>
+   </g>
+   <g id="body_Sensors_and_scope">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(535.950656 311.448916)">multi-modal / unified</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(533.851437 324.873135)">pretrained / language</text>
+   </g>
+   <g id="title_Deployment">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="752.13" y="292.358332" transform="rotate(-0 752.13 292.358332)">Deployment</text>
+   </g>
+   <g id="body_Deployment">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(691.96125 310.873135)">lightweight / robustness</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(707.219844 324.873135)">adversarial safety</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 425.7 219.869992 
+Q 425.7 239.491926 425.7 257.995827 
+" style="fill: none; stroke: #555555; stroke-linecap: round"/>
+    <path d="M 427.7 253.995827 
+L 425.7 257.995827 
+L 423.7 253.995827 
+z
+" style="fill: #555555; stroke: #555555; stroke-linecap: round"/>
+   </g>
+   <g id="title_OUTSIDE_DIRECT_LiDAR_SOT">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="425.7" y="395.809372" transform="rotate(-0 425.7 395.809372)">OUTSIDE DIRECT LiDAR SOT</text>
+   </g>
+   <g id="body_OUTSIDE_DIRECT_LiDAR_SOT">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(220.838281 408.835615)">Adjacent: RGB-D/depth, detection–MOT, monocular 3D VLT, open-vocabulary MOT</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(237.00625 422.835615)">Supporting: generic backbones, datasets, 2D trackers, enabling techniques</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p34c2635f4c">
+   <rect x="7.2" y="7.2" width="837" height="443.52"/>
+  </clipPath>
+ </defs>
+</svg>

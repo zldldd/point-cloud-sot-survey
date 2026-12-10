@@ -1,0 +1,12 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.9.1+cu126",
+  "torch_cuda": "12.6",
+  "nvcc": "11.5",
+  "arch": "8.0+PTX (driver JIT on RTX 4090)",
+  "checks": 100,
+  "equivalent_checks": 90,
+  "old_ball_query_equivalent": false,
+  "corrected_ball_query_all_equivalent": true,
+  "scope": "Original STNet and erikwijmans PointNet++ CUDA kernels compared with fallback functions on identical GPU inputs; forward and STNet backward checks included."
+}

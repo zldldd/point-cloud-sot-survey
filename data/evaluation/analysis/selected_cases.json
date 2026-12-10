@@ -1,0 +1,84 @@
+[
+  {
+    "title": "Dense/near KITTI Car",
+    "dataset": "KITTI",
+    "category": "Car",
+    "tracklet_key": "0020_3_0",
+    "frames": [
+      0,
+      14,
+      28,
+      42,
+      56,
+      70
+    ],
+    "backends": {
+      "bat": "original_cuda",
+      "m2track": "original_cuda",
+      "stnet": "original_cuda",
+      "cxtrack": "original_cuda",
+      "trackany": "original_cuda"
+    }
+  },
+  {
+    "title": "Sparse/far KITTI Car",
+    "dataset": "KITTI",
+    "category": "Car",
+    "tracklet_key": "0020_127_0",
+    "frames": [
+      0,
+      9,
+      18,
+      27,
+      36,
+      45
+    ],
+    "backends": {
+      "bat": "original_cuda",
+      "m2track": "original_cuda",
+      "stnet": "original_cuda",
+      "cxtrack": "original_cuda",
+      "trackany": "original_cuda"
+    }
+  },
+  {
+    "title": "Fast/occluded KITTI Car",
+    "dataset": "KITTI",
+    "category": "Car",
+    "tracklet_key": "0020_77_485",
+    "frames": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      11
+    ],
+    "backends": {
+      "bat": "original_cuda",
+      "m2track": "original_cuda",
+      "stnet": "original_cuda",
+      "cxtrack": "original_cuda",
+      "trackany": "original_cuda"
+    }
+  },
+  {
+    "title": "High-motion nuScenes Car",
+    "dataset": "nuScenes",
+    "category": "Car",
+    "tracklet_key": "437fe13d66554c51b1ea89f940e5bf4b",
+    "frames": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      40
+    ],
+    "backends": {
+      "bat": "original_cuda",
+      "m2track": "original_cuda",
+      "trackany": "original_cuda"
+    }
+  }
+]

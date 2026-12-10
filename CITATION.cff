@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Code and curated data for a point-cloud single-object-tracking survey submitted to Advanced Intelligent Systems."
+title: "Point Cloud Single Object Tracking Survey: Reproduction Code and Data"
+type: software
+authors:
+  - family-names: Zhao
+    given-names: Luda
+    orcid: https://orcid.org/0000-0002-7476-5896
+  - family-names: Dou
+    given-names: Zhenglei
+  - family-names: Hu
+    given-names: Yihua
+  - family-names: Wang
+    given-names: Bin
+repository-code: https://github.com/zldldd/point-cloud-sot-survey
+url: https://github.com/zldldd/point-cloud-sot-survey
+license: MIT
+date-released: 2026-12-10
+preferred-citation:
+  type: article
+  title: "A Survey on Single Object Tracking in Point Clouds: Paradigm Evolution, Benchmark Comparison, and Outlook"
+  authors:
+    - family-names: Zhao
+      given-names: Luda
+      orcid: https://orcid.org/0000-0002-7476-5896
+    - family-names: Dou
+      given-names: Zhenglei
+    - family-names: Hu
+      given-names: Yihua
+    - family-names: Wang
+      given-names: Bin
+  journal: Advanced Intelligent Systems
+  year: 2026
+  notes: "Manuscript 4948949, under review; no publication DOI assigned."

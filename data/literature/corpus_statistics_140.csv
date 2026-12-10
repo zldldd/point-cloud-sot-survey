@@ -1,0 +1,141 @@
+name,year,evidence_role,primary_mechanism,nonexclusive_attributes
+Siam2D3D,2019,direct,M,
+BEV Proposals,2019,direct,M,
+Point Siamese Person,2019,direct,M,
+SC3D,2019,direct,M,Completion
+3D-SiamRPN,2020,direct,M,
+P2B,2020,direct,M,
+Model-Free,2021,direct,T,
+BAT,2021,direct,M,
+MLVSNet,2021,direct,M,
+V2B,2021,direct,M,Completion
+PTT,2021,direct,M,Attention
+LTTR,2021,direct,M,Attention
+SA-P2B,2021,direct,M,
+PointSiamRCNN,2021,direct,M,
+STNet,2022,direct,M,Attention
+CMT,2022,direct,M,Attention
+PTTR,2022,direct,M,Attention
+M2-Track,2022,direct,T,Completion
+TAT,2022,direct,M,Temporal
+OST,2022,direct,M,Attention
+EMS,2022,direct,M,
+DeepPCT,2022,direct,M,Recovery
+PCRFF,2022,direct,M,
+GLT-T,2023,direct,M,Attention
+CXTrack,2023,direct,M,Attention;Temporal
+MBPTrack,2023,direct,M,Attention;Temporal
+BEVTrack,2023,direct,T,
+OSP2B,2023,direct,M,
+DMT,2023,direct,T,Lightweight
+SyncTrack,2023,direct,M,Attention
+StreamTrack,2023,direct,H,Attention;Temporal
+MTM,2023,direct,H,
+MMF-Track,2023,direct,M,Multimodal
+STTracker,2023,direct,M,Temporal
+CPNet,2023,direct,M,
+IGIT,2023,direct,M,Attention
+M2-Track (extension),2023,direct,T,
+IPCC,2023,direct,M,Completion
+MCST,2023,direct,M,Attention
+MVCTrack,2023,direct,M,Recovery
+MSF-Siam,2023,direct,M,
+BEVSiT,2023,direct,M,Attention
+M3SOT,2024,direct,M,Attention;Temporal
+SeqTrack3D,2024,direct,T,Attention;Temporal
+SCVTrack,2024,direct,M,Completion
+PillarTrack,2024,direct,M,Attention
+VoxelTrack,2024,direct,T,
+EasyTrack,2024,direct,M,Attention;Lightweight
+EST,2024,direct,T,Lightweight
+SiamMo,2024,direct,H,Temporal
+CMM,2024,direct,H,
+PTTR++,2022,direct,M,Attention
+MemDisst,2024,direct,M,Multimodal;Pretraining
+CUTrack,2024,direct,Both,Unified
+C-DHV,2024,direct,M,
+HVTrack,2024,direct,M,Attention;Temporal
+IterSiamAtt,2024,direct,M,Attention
+PreSegTrack,2024,direct,T,
+FocusTrack,2025,direct,T,Attention;Lightweight
+DetTrack,2025,direct,M,
+TrackAny3D,2025,direct,M,Attention;Temporal;Unified;Pretraining
+CFCET,2025,direct,M,Multimodal
+MVCTrack-VC,2025,direct,M,Multimodal
+Adversarial Geometric Attacks,2025,direct,Analysis,Robustness
+WeatherTrack,2025,direct,Analysis,Robustness
+SmallObj,2025,direct,M,
+UPVF,2025,direct,M,Attention
+SimTrack3D,2025,direct,T,Temporal;Lightweight
+VPMCAN,2025,direct,M,Attention;Temporal
+CompTrack,2026,direct,M,Attention;Lightweight
+PVGF,2026,direct,M,Attention
+VectorTrack,2026,direct,M,
+TCLM,2026,direct,M,Temporal
+GMN,2026,direct,M,Attention;Pretraining
+CAT,2023,direct,M,Temporal
+TrajTrack,2025,direct,T,Temporal
+P2P,2024,direct,T,
+STMD-Tracker,2024,direct,M,Temporal;Offline
+Spinello,2011,adjacent,not_applicable,
+Pieropan,2015,adjacent,not_applicable,
+Bibi3D,2016,adjacent,not_applicable,
+CAMS3D,2018,adjacent,not_applicable,
+Kart,2019,adjacent,not_applicable,
+Complexer-YOLO,2019,adjacent,not_applicable,
+PointTrackNet,2020,adjacent,not_applicable,
+L4D-Track,2024,adjacent,not_applicable,
+Open3DTrack,2024,adjacent,not_applicable,
+Mono3DVLT,2025,adjacent,not_applicable,
+NOVA,2026,adjacent,not_applicable,
+Monocular Multi-Object 3D VLT,2026,adjacent,not_applicable,
+CMC Review,2026,adjacent,not_applicable,
+Directed Data Association for Single Object Tracking in Point Clouds,2022,direct,not_reassigned_in_corpus_plot,Matching
+Real-Time 3D Single Object Tracking With Transformer,2023,direct,not_reassigned_in_corpus_plot,Attention
+Generalizable Structure-Aware Keypoint Correspondence for Category-Unified 3D Single Object Tracking,2026,direct,not_reassigned_in_corpus_plot,Category unified;Attention
+A Novel Object Re-Track Framework for 3D Point Clouds,2020,direct,not_reassigned_in_corpus_plot,Recovery
+PointRePar: SpatioTemporal Point Relation Parsing for Robust Category-Unified 3D Tracking,2026,direct,not_reassigned_in_corpus_plot,Category unified;Temporal/SSM
+GeoConDOT: A Robust 3D Specific Object Tracking Method Based on Geometric Consistency of Point Clouds,2025,direct,not_reassigned_in_corpus_plot,Robustness
+Revisiting Siamese-Based 3D Single Object Tracking With a Versatile Transformer,2025,direct,not_reassigned_in_corpus_plot,Attention
+Toward Class-Agnostic Tracking Using Feature Decorrelation in Point Clouds,2024,direct,not_reassigned_in_corpus_plot,Category unified
+Vpit: real-time embedded single object 3D tracking using voxel pseudo images,2024,direct,not_reassigned_in_corpus_plot,Representation/Efficiency
+UVTrack3D: Toward Category-Unified Structured Voxel Representation for 3D Single Object Tracking,2026,direct,not_reassigned_in_corpus_plot,Category unified;Representation/Efficiency
+MambaTrack3D: A State Space Model Framework for LiDAR-Based Object Tracking under High Temporal Variation,2025,direct,not_reassigned_in_corpus_plot,Temporal/SSM
+Accurate 3D Single Object Tracker in Point Clouds with Transformer,2022,direct,not_reassigned_in_corpus_plot,Attention
+Learning Adaptive Conceptual Prototypes for 3D Single Object Tracking,2025,direct,not_reassigned_in_corpus_plot,Category unified
+Self-Supervised Point Cloud Single Object Tracking,2026,direct,not_reassigned_in_corpus_plot,Self/Semi-supervised
+F-Siamese Tracker: A Frustum-based Double Siamese Network for 3D Single Object Tracking,2020,direct,not_reassigned_in_corpus_plot,Matching
+Object-Preserving Siamese Network for Single-Object Tracking on Point Clouds,2024,direct,not_reassigned_in_corpus_plot,Matching
+3D Single-Object Tracking with Spatial-Temporal Data Association,2022,direct,not_reassigned_in_corpus_plot,Recovery
+PPE: Point position embedding for single object tracking in point clouds,2023,direct,not_reassigned_in_corpus_plot,Attention
+Multi-Level Structure-Enhanced Network for 3D Single Object Tracking in Sparse Point Clouds,2023,direct,not_reassigned_in_corpus_plot,Representation/Efficiency
+Graph-Based Point Tracker for 3D Object Tracking in Point Clouds,2022,direct,not_reassigned_in_corpus_plot,Attention
+TH-Net: A Method Of Single 3d Object Tracking Based On Transformers And Hausdorff Distance,2022,direct,not_reassigned_in_corpus_plot,Attention
+Accurate 3D Single Object Tracker With Local-to-Global Feature Refinement,2022,direct,not_reassigned_in_corpus_plot,Attention
+TM2B: Transformer-Based Motion-to-Box Network for 3D Single Object Tracking on Point Clouds,2024,direct,not_reassigned_in_corpus_plot,Representation/Efficiency
+UAWTrack: Universal 3D Single Object Tracking in Adverse Weather,2025,direct,not_reassigned_in_corpus_plot,Robustness
+MixCycle: Mixup Assisted Semi-Supervised 3D Single Object Tracking with Cycle Consistency,2023,direct,not_reassigned_in_corpus_plot,Self/Semi-supervised
+GSOT3D: Towards Generic 3D Single Object Tracking in the Wild,2025,direct,not_reassigned_in_corpus_plot,Robustness;Category unified
+FlowTrack: Point-level Flow Network for 3D Single Object Tracking,2024,direct,not_reassigned_in_corpus_plot,Representation/Efficiency
+Tracking from Patterns: Learning Corresponding Patterns in Point Clouds for 3D Object Tracking,2020,adjacent,not_applicable,
+HyGFNet: Hybrid Geometry-Flow Learning Network for 3D Single Object Tracking,2024,direct,not_reassigned_in_corpus_plot,Representation/Efficiency
+State Space Models for Long-Term Temporal Context in 3D Single Object Tracking,2026,direct,not_reassigned_in_corpus_plot,Temporal/SSM
+3D Single-Object Tracking Method with Feature-Correlation Motion Offset Correction,2025,direct,not_reassigned_in_corpus_plot,Matching
+CDTracker: Coarse-to-Fine Feature Matching and Point Densification for 3D Single-Object Tracking,2024,direct,not_reassigned_in_corpus_plot,Representation/Efficiency
+Enhancing Point Cloud Tracking With Spatio-Temporal Triangle Optimization,2025,direct,not_reassigned_in_corpus_plot,Recovery
+Exploit Spatiotemporal Contextual Information for 3D Single Object Tracking via Memory Networks,2024,direct,not_reassigned_in_corpus_plot,Temporal/SSM
+Multimodal Localization Distillation Method for 3D Single Object Tracking Task in Intelligent Transportation Systems,2025,direct,not_reassigned_in_corpus_plot,Multi-modal
+Integrating Scaling Strategy and Central Guided Voting for 3D Point Cloud Object Tracking,2024,direct,not_reassigned_in_corpus_plot,Representation/Efficiency
+Learning the Incremental Warp for 3D Vehicle Tracking in LiDAR Point Clouds,2021,direct,not_reassigned_in_corpus_plot,Matching
+PBMA: Enhancing 3D point cloud tracking with Point-to-Box Motion Augmentation,2025,direct,not_reassigned_in_corpus_plot,Representation/Efficiency
+Enhancing 3D Object Tracking via Dual-Context Propagation and Temporal Context Fusion,2026,direct,not_reassigned_in_corpus_plot,Temporal/SSM
+Frequency-Domain Importance-Based Attack for 3D Point Cloud Object Tracking,2025,direct,not_reassigned_in_corpus_plot,Robustness
+Centralized Motion-Aware Enhancement for Single Object Tracking on Point Clouds,2022,direct,not_reassigned_in_corpus_plot,Attention
+3D Single Target Tracking Algorithm Based on Dynamic Search Center,2023,direct,not_reassigned_in_corpus_plot,Recovery
+3D Object Tracking with Reduced Cumulative Error on Sparse Point Clouds,2022,direct,not_reassigned_in_corpus_plot,Recovery
+Feature-concatenated transformer for 3D object tracking in point clouds,2023,direct,not_reassigned_in_corpus_plot,Attention
+An Improved SOTracker in LiDAR Point Cloud Sequences,2022,direct,not_reassigned_in_corpus_plot,Matching
+Tracking deformable objects with point clouds,2013,adjacent,not_applicable,
+Track deformable objects from point clouds with structure preserved registration,2022,adjacent,not_applicable,
+Tracking objects with point clouds from vision and touch,2017,adjacent,not_applicable,
+Single Object Tracking in Point Cloud Sequences,2026,adjacent,not_applicable,

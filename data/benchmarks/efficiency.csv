@@ -1,0 +1,12 @@
+﻿Method,Reference,Params,FLOPs,Reported speed,Hardware,Scope,KITTI Mean
+SC3D,1,6.46 M,19.82 G,2 FPS,GTX 1080Ti,Original paper,31.2/48.5
+P2B,3,1.34 M,4.30 G,40 FPS,GTX 1080Ti,Original paper,42.4/60.0
+BAT,4,1.48 M,2.77 G,57 FPS,RTX 2080,Original paper,51.2/72.8
+PTTR,11,2.27 M,2.61 G,50 FPS,Tesla V100,Original paper,57.9/78.2
+M2-Track,12,2.24 M,2.54 G,57 FPS,Tesla V100,Original paper,62.9/83.4
+CXTrack,15,18.30 M,4.63 G,34 FPS,RTX 3090,Original paper,67.5/85.3
+MBPTrack,16,7.38 M,n.r.,50 FPS,RTX 3090,Original paper,70.3/87.9
+M3SOT,28,n.r.,n.r.,38 FPS,RTX 3090,Original paper,70.3/88.6
+FocusTrack,35,n.r.,n.r.,105 FPS,RTX 3090,Network inference,71.3/89.4
+CompTrack,97,n.r.,0.94 G,90 FPS,RTX 3090,Network inference,71.4/89.3
+TrackAny3D,34,5.30 M tunable,n.r.,28 FPS,RTX 3090,Original paper,67.1/85.4

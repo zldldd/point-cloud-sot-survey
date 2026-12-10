@@ -1,0 +1,329 @@
+﻿operator_backend,method,dataset,category,stratum_value,stratum_variable,tracklets,frames,success_frame_weighted,precision_frame_weighted
+original_cuda,bat,KITTI,Car,<20 m,distance_stratum,8,1080,75.9215167548501,88.87566137566138
+original_cuda,bat,KITTI,Car,20–40 m,distance_stratum,62,2093,72.1293199554069,84.56760630673672
+original_cuda,bat,KITTI,Car,>40 m,distance_stratum,34,3168,46.7216810966811,56.72498797498798
+original_cuda,bat,KITTI,Pedestrian,<20 m,distance_stratum,29,2212,46.833290278136566,72.48557650908465
+original_cuda,bat,KITTI,Pedestrian,20–40 m,distance_stratum,33,3876,40.256277949776404,65.69487444100447
+original_cuda,bat,nuScenes,Car,<20 m,distance_stratum,2,54,21.957671957671966,26.27865961199295
+original_cuda,bat,nuScenes,Car,20–40 m,distance_stratum,4,107,48.28660436137072,52.60347129506008
+original_cuda,bat,nuScenes,Car,>40 m,distance_stratum,54,1567,28.3374358039323,28.24626979062205
+original_cuda,cxtrack,KITTI,Car,<20 m,distance_stratum,8,1080,77.24426807760142,90.06613756613754
+original_cuda,cxtrack,KITTI,Car,20–40 m,distance_stratum,62,2093,71.97005892658068,84.28548676995881
+original_cuda,cxtrack,KITTI,Car,>40 m,distance_stratum,34,3168,61.91378066378067,72.99933862433862
+original_cuda,cxtrack,KITTI,Cyclist,<20 m,distance_stratum,1,19,78.6967418546366,93.23308270676691
+original_cuda,cxtrack,KITTI,Cyclist,20–40 m,distance_stratum,7,289,72.53254242873619,92.20629428241885
+original_cuda,cxtrack,KITTI,Pedestrian,<20 m,distance_stratum,29,2212,63.63773357444243,88.00482218203739
+original_cuda,cxtrack,KITTI,Pedestrian,20–40 m,distance_stratum,33,3876,62.86549707602339,83.6736448965551
+original_cuda,cxtrack,KITTI,Van,20–40 m,distance_stratum,5,247,64.93155966840177,74.99518025833815
+original_cuda,cxtrack,KITTI,Van,>40 m,distance_stratum,10,1000,58.01428571428571,69.2952380952381
+original_cuda,m2track,KITTI,Car,<20 m,distance_stratum,8,1080,77.07231040564373,89.51058201058201
+original_cuda,m2track,KITTI,Car,20–40 m,distance_stratum,62,2093,74.25431711145998,87.33419789320409
+original_cuda,m2track,KITTI,Car,>40 m,distance_stratum,34,3168,57.73057960557962,70.56727994227995
+original_cuda,m2track,KITTI,Pedestrian,<20 m,distance_stratum,29,2212,56.255920089554806,80.7543270472746
+original_cuda,m2track,KITTI,Pedestrian,20–40 m,distance_stratum,33,3876,59.86657821023147,87.52518551280161
+original_cuda,m2track,nuScenes,Car,<20 m,distance_stratum,2,54,46.56084656084656,49.2063492063492
+original_cuda,m2track,nuScenes,Car,20–40 m,distance_stratum,4,107,60.74766355140188,73.03070761014686
+original_cuda,m2track,nuScenes,Car,>40 m,distance_stratum,54,1567,44.19424438569301,50.22335673261009
+original_cuda,stnet,KITTI,Car,<20 m,distance_stratum,8,1080,80.72751322751323,90.37918871252205
+original_cuda,stnet,KITTI,Car,20–40 m,distance_stratum,62,2093,74.18151206971085,86.20799490364708
+original_cuda,stnet,KITTI,Car,>40 m,distance_stratum,34,3168,56.564153439153436,65.26725589225589
+original_cuda,stnet,KITTI,Cyclist,<20 m,distance_stratum,1,19,73.1829573934837,92.23057644110276
+original_cuda,stnet,KITTI,Cyclist,20–40 m,distance_stratum,7,289,70.55528093590377,91.53072993903444
+original_cuda,stnet,KITTI,Pedestrian,<20 m,distance_stratum,29,2212,45.77628519762336,67.6763110307414
+original_cuda,stnet,KITTI,Pedestrian,20–40 m,distance_stratum,33,3876,49.303405572755416,75.01351417760087
+original_cuda,stnet,KITTI,Van,20–40 m,distance_stratum,5,247,60.439560439560424,74.93734335839599
+original_cuda,stnet,KITTI,Van,>40 m,distance_stratum,10,1000,52.576190476190476,61.57619047619047
+original_cuda,trackany,KITTI,Car,<20 m,distance_stratum,8,1080,80.66137566137566,91.12433862433862
+original_cuda,trackany,KITTI,Car,20–40 m,distance_stratum,62,2093,76.86164766910106,88.43764930721453
+original_cuda,trackany,KITTI,Car,>40 m,distance_stratum,34,3168,66.28787878787878,77.5297619047619
+original_cuda,trackany,KITTI,Cyclist,<20 m,distance_stratum,1,19,81.20300751879702,94.23558897243109
+original_cuda,trackany,KITTI,Cyclist,20–40 m,distance_stratum,7,289,73.04333498105125,91.76141044653156
+original_cuda,trackany,KITTI,Pedestrian,<20 m,distance_stratum,29,2212,58.10083527081719,83.326875053819
+original_cuda,trackany,KITTI,Pedestrian,20–40 m,distance_stratum,33,3876,58.46601798614182,83.55078873654726
+original_cuda,trackany,KITTI,Van,20–40 m,distance_stratum,5,247,74.57104299209564,86.11914401388084
+original_cuda,trackany,KITTI,Van,>40 m,distance_stratum,10,1000,67.23333333333333,79.65238095238095
+original_cuda,trackany,nuScenes,Car,<20 m,distance_stratum,2,54,52.46913580246913,54.93827160493826
+original_cuda,trackany,nuScenes,Car,20–40 m,distance_stratum,4,107,77.03604806408545,86.78237650200268
+original_cuda,trackany,nuScenes,Car,>40 m,distance_stratum,54,1567,47.37289938310998,52.113532075242354
+pytorch_fallback,bat,KITTI,Car,<20 m,distance_stratum,8,1080,71.80776014109348,85.04409171075835
+pytorch_fallback,bat,KITTI,Car,20–40 m,distance_stratum,62,2093,71.344390599049,83.91463608854913
+pytorch_fallback,bat,KITTI,Car,>40 m,distance_stratum,34,3168,46.279761904761905,56.77158489658491
+pytorch_fallback,bat,nuScenes,Car,>40 m,distance_stratum,46,1370,27.01077511296489,26.812652068126518
+pytorch_fallback,cxtrack,KITTI,Car,<20 m,distance_stratum,8,1080,77.24426807760142,90.06613756613754
+pytorch_fallback,cxtrack,KITTI,Car,20–40 m,distance_stratum,62,2093,71.97005892658068,84.28548676995881
+pytorch_fallback,cxtrack,KITTI,Car,>40 m,distance_stratum,34,3168,61.91378066378067,72.99933862433862
+pytorch_fallback,cxtrack,KITTI,Cyclist,<20 m,distance_stratum,1,19,78.6967418546366,93.23308270676691
+pytorch_fallback,cxtrack,KITTI,Cyclist,20–40 m,distance_stratum,7,289,72.53254242873619,92.20629428241885
+pytorch_fallback,cxtrack,KITTI,Pedestrian,<20 m,distance_stratum,29,2212,63.63773357444243,88.00482218203739
+pytorch_fallback,cxtrack,KITTI,Pedestrian,20–40 m,distance_stratum,33,3876,62.86549707602339,83.6736448965551
+pytorch_fallback,cxtrack,KITTI,Van,20–40 m,distance_stratum,5,247,64.93155966840177,74.99518025833815
+pytorch_fallback,cxtrack,KITTI,Van,>40 m,distance_stratum,10,1000,58.01428571428571,69.2952380952381
+pytorch_fallback,m2track,KITTI,Car,<20 m,distance_stratum,8,1080,77.07231040564373,89.51058201058201
+pytorch_fallback,m2track,KITTI,Car,20–40 m,distance_stratum,62,2093,74.25431711145998,87.33419789320409
+pytorch_fallback,m2track,KITTI,Car,>40 m,distance_stratum,34,3168,57.73057960557962,70.56727994227995
+pytorch_fallback,m2track,KITTI,Pedestrian,<20 m,distance_stratum,29,2212,56.255920089554806,80.7543270472746
+pytorch_fallback,m2track,KITTI,Pedestrian,20–40 m,distance_stratum,33,3876,59.86657821023147,87.52518551280161
+pytorch_fallback,m2track,nuScenes,Car,>40 m,distance_stratum,46,1370,43.10740354535975,48.06047966631908
+pytorch_fallback,stnet,KITTI,Car,<20 m,distance_stratum,8,1080,80.66578483245148,90.25132275132275
+pytorch_fallback,stnet,KITTI,Car,20–40 m,distance_stratum,62,2093,74.27479352945193,86.28079994539623
+pytorch_fallback,stnet,KITTI,Car,>40 m,distance_stratum,34,3168,60.22126022126022,70.06373256373256
+pytorch_fallback,stnet,KITTI,Cyclist,<20 m,distance_stratum,1,19,73.68421052631578,91.97994987468672
+pytorch_fallback,stnet,KITTI,Cyclist,20–40 m,distance_stratum,7,289,70.55528093590377,91.646070192783
+pytorch_fallback,stnet,KITTI,Pedestrian,<20 m,distance_stratum,29,2212,45.862395591147845,67.98415568759151
+pytorch_fallback,stnet,KITTI,Pedestrian,20–40 m,distance_stratum,33,3876,47.61413337264731,72.49250577423952
+pytorch_fallback,stnet,KITTI,Van,20–40 m,distance_stratum,5,247,60.36244457297088,74.64815885868516
+pytorch_fallback,stnet,KITTI,Van,>40 m,distance_stratum,10,1000,52.58095238095238,61.64285714285713
+pytorch_fallback,trackany,KITTI,Car,<20 m,distance_stratum,8,1080,80.66137566137566,91.12433862433862
+pytorch_fallback,trackany,KITTI,Car,20–40 m,distance_stratum,62,2093,76.86164766910106,88.43764930721453
+pytorch_fallback,trackany,KITTI,Car,>40 m,distance_stratum,34,3168,66.28787878787878,77.5297619047619
+pytorch_fallback,trackany,KITTI,Cyclist,<20 m,distance_stratum,1,19,81.20300751879702,94.23558897243109
+pytorch_fallback,trackany,KITTI,Cyclist,20–40 m,distance_stratum,7,289,73.04333498105125,91.76141044653156
+pytorch_fallback,trackany,KITTI,Pedestrian,<20 m,distance_stratum,29,2212,58.10083527081719,83.326875053819
+pytorch_fallback,trackany,KITTI,Pedestrian,20–40 m,distance_stratum,33,3876,58.46601798614182,83.55078873654726
+pytorch_fallback,trackany,KITTI,Van,20–40 m,distance_stratum,5,247,74.57104299209564,86.11914401388084
+pytorch_fallback,trackany,KITTI,Van,>40 m,distance_stratum,10,1000,67.23333333333333,79.65238095238095
+pytorch_fallback,trackany,nuScenes,Car,>40 m,distance_stratum,46,1370,46.027111574556834,51.035801181786574
+original_cuda,bat,KITTI,Car,0.1–0.3,motion_stratum,16,2664,66.36815386815387,77.87609037609037
+original_cuda,bat,KITTI,Car,>0.3 m/frame,motion_stratum,88,3677,55.526632736314546,66.6925676988228
+original_cuda,bat,KITTI,Pedestrian,<0.1 m/frame,motion_stratum,3,352,37.472943722943725,58.26569264069263
+original_cuda,bat,KITTI,Pedestrian,0.1–0.3,motion_stratum,35,4650,42.85714285714286,69.89349718381978
+original_cuda,bat,KITTI,Pedestrian,>0.3 m/frame,motion_stratum,24,1086,43.41839866701745,63.956853459615886
+original_cuda,bat,nuScenes,Car,<0.1 m/frame,motion_stratum,34,947,40.41333534469755,43.86785337154925
+original_cuda,bat,nuScenes,Car,0.1–0.3,motion_stratum,4,101,23.385195662423385,25.223950966525226
+original_cuda,bat,nuScenes,Car,>0.3 m/frame,motion_stratum,22,680,14.887955182072828,10.61624649859944
+original_cuda,cxtrack,KITTI,Car,0.1–0.3,motion_stratum,16,2664,74.87666237666238,86.36314886314887
+original_cuda,cxtrack,KITTI,Car,>0.3 m/frame,motion_stratum,88,3677,62.74913555305179,74.75426395741869
+original_cuda,cxtrack,KITTI,Cyclist,>0.3 m/frame,motion_stratum,8,308,72.91280148423004,92.26963512677798
+original_cuda,cxtrack,KITTI,Pedestrian,<0.1 m/frame,motion_stratum,3,352,48.80952380952381,63.96103896103897
+original_cuda,cxtrack,KITTI,Pedestrian,0.1–0.3,motion_stratum,35,4650,62.90015360983104,85.25857654889911
+original_cuda,cxtrack,KITTI,Pedestrian,>0.3 m/frame,motion_stratum,24,1086,68.84591774094535,92.09857055160924
+original_cuda,cxtrack,KITTI,Van,0.1–0.3,motion_stratum,2,435,66.02079912424739,76.80350301039958
+original_cuda,cxtrack,KITTI,Van,>0.3 m/frame,motion_stratum,13,812,55.82922824302135,67.00680272108843
+original_cuda,m2track,KITTI,Car,0.1–0.3,motion_stratum,16,2664,75.64707564707565,88.33476333476334
+original_cuda,m2track,KITTI,Car,>0.3 m/frame,motion_stratum,88,3677,59.83656448709481,72.80262118445421
+original_cuda,m2track,KITTI,Pedestrian,<0.1 m/frame,motion_stratum,3,352,56.22294372294371,87.02651515151516
+original_cuda,m2track,KITTI,Pedestrian,0.1–0.3,motion_stratum,35,4650,58.15975422427036,84.53558627752177
+original_cuda,m2track,KITTI,Pedestrian,>0.3 m/frame,motion_stratum,24,1086,61.00149083574498,86.69648338156625
+original_cuda,m2track,nuScenes,Car,<0.1 m/frame,motion_stratum,34,947,58.00774375219992,69.78930959923568
+original_cuda,m2track,nuScenes,Car,0.1–0.3,motion_stratum,4,101,48.51485148514851,63.554926921263565
+original_cuda,m2track,nuScenes,Car,>0.3 m/frame,motion_stratum,22,680,27.107843137254896,24.502801120448186
+original_cuda,stnet,KITTI,Car,0.1–0.3,motion_stratum,16,2664,75.94380094380095,85.3925353925354
+original_cuda,stnet,KITTI,Car,>0.3 m/frame,motion_stratum,88,3677,59.64878200396286,69.98199878265149
+original_cuda,stnet,KITTI,Cyclist,>0.3 m/frame,motion_stratum,8,308,70.717377860235,91.57390228818801
+original_cuda,stnet,KITTI,Pedestrian,<0.1 m/frame,motion_stratum,3,352,41.55844155844155,61.958874458874455
+original_cuda,stnet,KITTI,Pedestrian,0.1–0.3,motion_stratum,35,4650,46.663594470046085,71.18074756784435
+original_cuda,stnet,KITTI,Pedestrian,>0.3 m/frame,motion_stratum,24,1086,55.932649302815044,80.71121634657545
+original_cuda,stnet,KITTI,Van,0.1–0.3,motion_stratum,2,435,65.76902025177887,78.97099069512862
+original_cuda,stnet,KITTI,Van,>0.3 m/frame,motion_stratum,13,812,47.900539526155285,56.321839080459775
+original_cuda,trackany,KITTI,Car,0.1–0.3,motion_stratum,16,2664,78.98970398970398,89.7165022165022
+original_cuda,trackany,KITTI,Car,>0.3 m/frame,motion_stratum,88,3677,67.32584793504022,78.90231425722315
+original_cuda,trackany,KITTI,Cyclist,>0.3 m/frame,motion_stratum,8,308,73.54669140383427,91.91403834260977
+original_cuda,trackany,KITTI,Pedestrian,<0.1 m/frame,motion_stratum,3,352,43.6823593073593,63.25757575757576
+original_cuda,trackany,KITTI,Pedestrian,0.1–0.3,motion_stratum,35,4650,58.67281105990783,83.75934459805427
+original_cuda,trackany,KITTI,Pedestrian,>0.3 m/frame,motion_stratum,24,1086,61.628518810839246,88.77926861352276
+original_cuda,trackany,KITTI,Van,0.1–0.3,motion_stratum,2,435,73.82594417077176,84.22550629447181
+original_cuda,trackany,KITTI,Van,>0.3 m/frame,motion_stratum,13,812,65.93361482524045,79.16959887403237
+original_cuda,trackany,nuScenes,Car,<0.1 m/frame,motion_stratum,34,947,67.41087142354301,77.10564690501333
+original_cuda,trackany,nuScenes,Car,0.1–0.3,motion_stratum,4,101,45.54455445544554,54.596888260254595
+original_cuda,trackany,nuScenes,Car,>0.3 m/frame,motion_stratum,22,680,24.810924369747895,22.619047619047617
+pytorch_fallback,bat,KITTI,Car,0.1–0.3,motion_stratum,16,2664,68.79200629200629,81.69419419419418
+pytorch_fallback,bat,KITTI,Car,>0.3 m/frame,motion_stratum,88,3677,51.73472162865691,62.46940440576558
+pytorch_fallback,bat,nuScenes,Car,<0.1 m/frame,motion_stratum,24,697,40.042358406777346,43.74530299924849
+pytorch_fallback,bat,nuScenes,Car,0.1–0.3,motion_stratum,3,69,16.977225672877843,15.59696342305038
+pytorch_fallback,bat,nuScenes,Car,>0.3 m/frame,motion_stratum,19,604,13.118889940081994,8.554083885209712
+pytorch_fallback,cxtrack,KITTI,Car,0.1–0.3,motion_stratum,16,2664,74.87666237666238,86.36314886314887
+pytorch_fallback,cxtrack,KITTI,Car,>0.3 m/frame,motion_stratum,88,3677,62.74913555305179,74.75426395741869
+pytorch_fallback,cxtrack,KITTI,Cyclist,>0.3 m/frame,motion_stratum,8,308,72.91280148423004,92.26963512677798
+pytorch_fallback,cxtrack,KITTI,Pedestrian,<0.1 m/frame,motion_stratum,3,352,48.80952380952381,63.96103896103897
+pytorch_fallback,cxtrack,KITTI,Pedestrian,0.1–0.3,motion_stratum,35,4650,62.90015360983104,85.25857654889911
+pytorch_fallback,cxtrack,KITTI,Pedestrian,>0.3 m/frame,motion_stratum,24,1086,68.84591774094535,92.09857055160924
+pytorch_fallback,cxtrack,KITTI,Van,0.1–0.3,motion_stratum,2,435,66.02079912424739,76.80350301039958
+pytorch_fallback,cxtrack,KITTI,Van,>0.3 m/frame,motion_stratum,13,812,55.82922824302135,67.00680272108843
+pytorch_fallback,m2track,KITTI,Car,0.1–0.3,motion_stratum,16,2664,75.64707564707565,88.33476333476334
+pytorch_fallback,m2track,KITTI,Car,>0.3 m/frame,motion_stratum,88,3677,59.83656448709481,72.80262118445421
+pytorch_fallback,m2track,KITTI,Pedestrian,<0.1 m/frame,motion_stratum,3,352,56.22294372294371,87.02651515151516
+pytorch_fallback,m2track,KITTI,Pedestrian,0.1–0.3,motion_stratum,35,4650,58.15975422427036,84.53558627752177
+pytorch_fallback,m2track,KITTI,Pedestrian,>0.3 m/frame,motion_stratum,24,1086,61.00149083574498,86.69648338156625
+pytorch_fallback,m2track,nuScenes,Car,<0.1 m/frame,motion_stratum,24,697,57.6074332171893,68.41565894650543
+pytorch_fallback,m2track,nuScenes,Car,0.1–0.3,motion_stratum,3,69,43.892339544513455,58.661145617667366
+pytorch_fallback,m2track,nuScenes,Car,>0.3 m/frame,motion_stratum,19,604,26.28508356985178,23.360138757489757
+pytorch_fallback,stnet,KITTI,Car,0.1–0.3,motion_stratum,16,2664,75.78650078650078,85.34606034606034
+pytorch_fallback,stnet,KITTI,Car,>0.3 m/frame,motion_stratum,88,3677,62.94857350065401,74.15206495978865
+pytorch_fallback,stnet,KITTI,Cyclist,>0.3 m/frame,motion_stratum,8,308,70.74829931972789,91.66666666666666
+pytorch_fallback,stnet,KITTI,Pedestrian,<0.1 m/frame,motion_stratum,3,352,42.30248917748918,62.21590909090909
+pytorch_fallback,stnet,KITTI,Pedestrian,0.1–0.3,motion_stratum,35,4650,45.322068612391185,69.21351766513055
+pytorch_fallback,stnet,KITTI,Pedestrian,>0.3 m/frame,motion_stratum,24,1086,55.58186442164343,80.68052266947296
+pytorch_fallback,stnet,KITTI,Van,0.1–0.3,motion_stratum,2,435,65.61576354679802,78.6535303776683
+pytorch_fallback,stnet,KITTI,Van,>0.3 m/frame,motion_stratum,13,812,47.965048088200795,56.48604269293924
+pytorch_fallback,trackany,KITTI,Car,0.1–0.3,motion_stratum,16,2664,78.98970398970398,89.7165022165022
+pytorch_fallback,trackany,KITTI,Car,>0.3 m/frame,motion_stratum,88,3677,67.32584793504022,78.90231425722315
+pytorch_fallback,trackany,KITTI,Cyclist,>0.3 m/frame,motion_stratum,8,308,73.54669140383427,91.91403834260977
+pytorch_fallback,trackany,KITTI,Pedestrian,<0.1 m/frame,motion_stratum,3,352,43.6823593073593,63.25757575757576
+pytorch_fallback,trackany,KITTI,Pedestrian,0.1–0.3,motion_stratum,35,4650,58.67281105990783,83.75934459805427
+pytorch_fallback,trackany,KITTI,Pedestrian,>0.3 m/frame,motion_stratum,24,1086,61.628518810839246,88.77926861352276
+pytorch_fallback,trackany,KITTI,Van,0.1–0.3,motion_stratum,2,435,73.82594417077176,84.22550629447181
+pytorch_fallback,trackany,KITTI,Van,>0.3 m/frame,motion_stratum,13,812,65.93361482524045,79.16959887403237
+pytorch_fallback,trackany,nuScenes,Car,<0.1 m/frame,motion_stratum,24,697,64.95866639338662,75.5141080822573
+pytorch_fallback,trackany,nuScenes,Car,0.1–0.3,motion_stratum,3,69,56.107660455486545,68.53002070393374
+pytorch_fallback,trackany,nuScenes,Car,>0.3 m/frame,motion_stratum,19,604,23.02901292967518,20.789971617786183
+original_cuda,bat,KITTI,Car,<50 pts,density_stratum,39,2934,59.19433894894019,71.5080988087123
+original_cuda,bat,KITTI,Car,50–200 pts,density_stratum,51,2105,66.60332541567695,78.83044904422577
+original_cuda,bat,KITTI,Car,>200 pts,density_stratum,14,1302,51.536098310291855,59.099553800014625
+original_cuda,bat,KITTI,Pedestrian,<50 pts,density_stratum,2,77,46.3821892393321,72.85095856524427
+original_cuda,bat,KITTI,Pedestrian,50–200 pts,density_stratum,24,2223,43.00494826810616,67.67988346935715
+original_cuda,bat,KITTI,Pedestrian,>200 pts,density_stratum,36,3788,42.35933021571881,68.34992708804747
+original_cuda,bat,nuScenes,Car,<50 pts,density_stratum,54,1558,30.619231004340126,31.0532428632557
+original_cuda,bat,nuScenes,Car,50–200 pts,density_stratum,5,129,21.151716500553714,21.92691029900332
+original_cuda,bat,nuScenes,Car,>200 pts,density_stratum,1,41,7.897793263646923,2.439024390243903
+original_cuda,cxtrack,KITTI,Car,<50 pts,density_stratum,39,2934,61.56879929886065,74.44898886616679
+original_cuda,cxtrack,KITTI,Car,50–200 pts,density_stratum,51,2105,71.62764393168193,83.10824567356633
+original_cuda,cxtrack,KITTI,Car,>200 pts,density_stratum,14,1302,75.86862702070076,85.68868407578084
+original_cuda,cxtrack,KITTI,Cyclist,>200 pts,density_stratum,8,308,72.91280148423004,92.26963512677798
+original_cuda,cxtrack,KITTI,Pedestrian,<50 pts,density_stratum,2,77,62.152133580705005,89.67223252937539
+original_cuda,cxtrack,KITTI,Pedestrian,50–200 pts,density_stratum,24,2223,56.585909217488165,79.35436882805304
+original_cuda,cxtrack,KITTI,Pedestrian,>200 pts,density_stratum,36,3788,67.01614119776738,88.6156785839996
+original_cuda,cxtrack,KITTI,Van,<50 pts,density_stratum,6,447,45.17950356876531,60.722275487376166
+original_cuda,cxtrack,KITTI,Van,50–200 pts,density_stratum,3,127,60.10498687664041,63.32958380202475
+original_cuda,cxtrack,KITTI,Van,>200 pts,density_stratum,6,673,68.6832236609354,78.20703318474494
+original_cuda,m2track,KITTI,Car,<50 pts,density_stratum,39,2934,61.711623981562646,76.73580679715649
+original_cuda,m2track,KITTI,Car,50–200 pts,density_stratum,51,2105,71.54394299287411,83.97692568713946
+original_cuda,m2track,KITTI,Car,>200 pts,density_stratum,14,1302,69.03298953990199,77.65342696218273
+original_cuda,m2track,KITTI,Pedestrian,<50 pts,density_stratum,2,77,65.86270871985157,89.8577612863327
+original_cuda,m2track,KITTI,Pedestrian,50–200 pts,density_stratum,24,2223,56.36527215474583,83.53362037572565
+original_cuda,m2track,KITTI,Pedestrian,>200 pts,density_stratum,36,3788,59.69100417358072,85.86639513249861
+original_cuda,m2track,nuScenes,Car,<50 pts,density_stratum,54,1558,44.532061861972,51.15227092120546
+original_cuda,m2track,nuScenes,Car,50–200 pts,density_stratum,5,129,45.36729420450351,48.246585455887775
+original_cuda,m2track,nuScenes,Car,>200 pts,density_stratum,1,41,73.98373983739836,79.32636469221838
+original_cuda,stnet,KITTI,Car,<50 pts,density_stratum,39,2934,62.94024085435129,73.93449540688806
+original_cuda,stnet,KITTI,Car,50–200 pts,density_stratum,51,2105,69.32021264562833,79.61316593145574
+original_cuda,stnet,KITTI,Car,>200 pts,density_stratum,14,1302,69.93636164143076,77.03533026113672
+original_cuda,stnet,KITTI,Cyclist,>200 pts,density_stratum,8,308,70.717377860235,91.57390228818801
+original_cuda,stnet,KITTI,Pedestrian,<50 pts,density_stratum,2,77,60.48237476808905,87.94063079777365
+original_cuda,stnet,KITTI,Pedestrian,50–200 pts,density_stratum,24,2223,48.31094831094831,73.34789966368913
+original_cuda,stnet,KITTI,Pedestrian,>200 pts,density_stratum,36,3788,47.59893397696988,71.44365666012973
+original_cuda,stnet,KITTI,Van,<50 pts,density_stratum,6,447,34.26014701182486,43.86918078193246
+original_cuda,stnet,KITTI,Van,50–200 pts,density_stratum,3,127,57.25534308211471,63.02962129733783
+original_cuda,stnet,KITTI,Van,>200 pts,density_stratum,6,673,66.74449869100685,77.96646147314796
+original_cuda,trackany,KITTI,Car,<50 pts,density_stratum,39,2934,67.77355795760703,79.90229493296978
+original_cuda,trackany,KITTI,Car,50–200 pts,density_stratum,51,2105,74.09342834520982,85.50390227349845
+original_cuda,trackany,KITTI,Car,>200 pts,density_stratum,14,1302,79.2407285494843,88.10255284909664
+original_cuda,trackany,KITTI,Cyclist,>200 pts,density_stratum,8,308,73.54669140383427,91.91403834260977
+original_cuda,trackany,KITTI,Pedestrian,<50 pts,density_stratum,2,77,53.370439084724794,85.2813852813853
+original_cuda,trackany,KITTI,Pedestrian,50–200 pts,density_stratum,24,2223,52.091767881241566,78.4503995030311
+original_cuda,trackany,KITTI,Pedestrian,>200 pts,density_stratum,36,3788,62.0970986071303,86.37803590285111
+original_cuda,trackany,KITTI,Van,<50 pts,density_stratum,6,447,58.41056780654096,74.5499094492383
+original_cuda,trackany,KITTI,Van,50–200 pts,density_stratum,3,127,70.67866516685413,82.11473565804275
+original_cuda,trackany,KITTI,Van,>200 pts,density_stratum,6,673,75.13620604259535,84.9501167480365
+original_cuda,trackany,nuScenes,Car,<50 pts,density_stratum,54,1558,49.64851152270922,54.89333088819609
+original_cuda,trackany,nuScenes,Car,50–200 pts,density_stratum,5,129,38.94425987449244,40.53156146179402
+original_cuda,trackany,nuScenes,Car,>200 pts,density_stratum,1,41,71.54471544715446,77.11962833914056
+pytorch_fallback,bat,KITTI,Car,<50 pts,density_stratum,39,2934,52.97984224364592,64.79533872171909
+pytorch_fallback,bat,KITTI,Car,50–200 pts,density_stratum,51,2105,65.41567695961996,77.99117746861214
+pytorch_fallback,bat,KITTI,Car,>200 pts,density_stratum,14,1302,61.71092092751077,71.46880257479337
+pytorch_fallback,bat,nuScenes,Car,<50 pts,density_stratum,42,1243,28.77447036739072,29.115427345515847
+pytorch_fallback,bat,nuScenes,Car,50–200 pts,density_stratum,3,86,10.575858250276855,5.149501661129567
+pytorch_fallback,bat,nuScenes,Car,>200 pts,density_stratum,1,41,8.013937282229968,2.439024390243903
+pytorch_fallback,cxtrack,KITTI,Car,<50 pts,density_stratum,39,2934,61.56879929886065,74.44898886616679
+pytorch_fallback,cxtrack,KITTI,Car,50–200 pts,density_stratum,51,2105,71.62764393168193,83.10824567356633
+pytorch_fallback,cxtrack,KITTI,Car,>200 pts,density_stratum,14,1302,75.86862702070076,85.68868407578084
+pytorch_fallback,cxtrack,KITTI,Cyclist,>200 pts,density_stratum,8,308,72.91280148423004,92.26963512677798
+pytorch_fallback,cxtrack,KITTI,Pedestrian,<50 pts,density_stratum,2,77,62.152133580705005,89.67223252937539
+pytorch_fallback,cxtrack,KITTI,Pedestrian,50–200 pts,density_stratum,24,2223,56.585909217488165,79.35436882805304
+pytorch_fallback,cxtrack,KITTI,Pedestrian,>200 pts,density_stratum,36,3788,67.01614119776738,88.6156785839996
+pytorch_fallback,cxtrack,KITTI,Van,<50 pts,density_stratum,6,447,45.17950356876531,60.722275487376166
+pytorch_fallback,cxtrack,KITTI,Van,50–200 pts,density_stratum,3,127,60.10498687664041,63.32958380202475
+pytorch_fallback,cxtrack,KITTI,Van,>200 pts,density_stratum,6,673,68.6832236609354,78.20703318474494
+pytorch_fallback,m2track,KITTI,Car,<50 pts,density_stratum,39,2934,61.711623981562646,76.73580679715649
+pytorch_fallback,m2track,KITTI,Car,50–200 pts,density_stratum,51,2105,71.54394299287411,83.97692568713946
+pytorch_fallback,m2track,KITTI,Car,>200 pts,density_stratum,14,1302,69.03298953990199,77.65342696218273
+pytorch_fallback,m2track,KITTI,Pedestrian,<50 pts,density_stratum,2,77,65.86270871985157,89.8577612863327
+pytorch_fallback,m2track,KITTI,Pedestrian,50–200 pts,density_stratum,24,2223,56.36527215474583,83.53362037572565
+pytorch_fallback,m2track,KITTI,Pedestrian,>200 pts,density_stratum,36,3788,59.69100417358072,85.86639513249861
+pytorch_fallback,m2track,nuScenes,Car,<50 pts,density_stratum,42,1243,43.01421292571735,48.419721871049305
+pytorch_fallback,m2track,nuScenes,Car,50–200 pts,density_stratum,3,86,29.734219269102987,27.962347729789588
+pytorch_fallback,m2track,nuScenes,Car,>200 pts,density_stratum,1,41,73.98373983739836,79.32636469221838
+pytorch_fallback,stnet,KITTI,Car,<50 pts,density_stratum,39,2934,66.9539390398286,79.1573343720583
+pytorch_fallback,stnet,KITTI,Car,50–200 pts,density_stratum,51,2105,69.4265354597896,79.59054405610225
+pytorch_fallback,stnet,KITTI,Car,>200 pts,density_stratum,14,1302,69.7169190256748,76.98412698412697
+pytorch_fallback,stnet,KITTI,Cyclist,>200 pts,density_stratum,8,308,70.74829931972789,91.66666666666666
+pytorch_fallback,stnet,KITTI,Pedestrian,<50 pts,density_stratum,2,77,59.49288806431663,88.06431663574521
+pytorch_fallback,stnet,KITTI,Pedestrian,50–200 pts,density_stratum,24,2223,45.98247756142492,68.83447936079514
+pytorch_fallback,stnet,KITTI,Pedestrian,>200 pts,density_stratum,36,3788,47.30728616684266,71.69004877558203
+pytorch_fallback,stnet,KITTI,Van,<50 pts,density_stratum,6,447,34.16426973473953,43.69873228933632
+pytorch_fallback,stnet,KITTI,Van,50–200 pts,density_stratum,3,127,57.51781027371577,63.17960254968129
+pytorch_fallback,stnet,KITTI,Van,>200 pts,density_stratum,6,673,66.73742305243049,78.04429349748813
+pytorch_fallback,trackany,KITTI,Car,<50 pts,density_stratum,39,2934,67.77355795760703,79.90229493296978
+pytorch_fallback,trackany,KITTI,Car,50–200 pts,density_stratum,51,2105,74.09342834520982,85.50390227349845
+pytorch_fallback,trackany,KITTI,Car,>200 pts,density_stratum,14,1302,79.2407285494843,88.10255284909664
+pytorch_fallback,trackany,KITTI,Cyclist,>200 pts,density_stratum,8,308,73.54669140383427,91.91403834260977
+pytorch_fallback,trackany,KITTI,Pedestrian,<50 pts,density_stratum,2,77,53.370439084724794,85.2813852813853
+pytorch_fallback,trackany,KITTI,Pedestrian,50–200 pts,density_stratum,24,2223,52.091767881241566,78.4503995030311
+pytorch_fallback,trackany,KITTI,Pedestrian,>200 pts,density_stratum,36,3788,62.0970986071303,86.37803590285111
+pytorch_fallback,trackany,KITTI,Van,<50 pts,density_stratum,6,447,58.41056780654096,74.5499094492383
+pytorch_fallback,trackany,KITTI,Van,50–200 pts,density_stratum,3,127,70.67866516685413,82.11473565804275
+pytorch_fallback,trackany,KITTI,Van,>200 pts,density_stratum,6,673,75.13620604259535,84.9501167480365
+pytorch_fallback,trackany,nuScenes,Car,<50 pts,density_stratum,42,1243,47.15933034517105,52.66827567712523
+pytorch_fallback,trackany,nuScenes,Car,50–200 pts,density_stratum,3,86,17.497231450719827,15.005537098560353
+pytorch_fallback,trackany,nuScenes,Car,>200 pts,density_stratum,1,41,71.54471544715446,77.11962833914056
+original_cuda,bat,KITTI,Car,none reported,occlusion_stratum,7,1486,62.244440171761845,72.94751009421265
+original_cuda,bat,KITTI,Car,occlusion present,occlusion_stratum,97,4855,59.41935167475846,70.91461919474277
+original_cuda,bat,KITTI,Pedestrian,none reported,occlusion_stratum,6,531,42.103847188592944,63.50103129764148
+original_cuda,bat,KITTI,Pedestrian,occlusion present,occlusion_stratum,56,5557,42.697755726368285,68.60759059787313
+original_cuda,bat,nuScenes,Car,not annotated,occlusion_stratum,60,1728,29.373346560846567,29.693011463844794
+original_cuda,cxtrack,KITTI,Car,none reported,occlusion_stratum,7,1486,71.73300006409023,83.95821316413509
+original_cuda,cxtrack,KITTI,Car,occlusion present,occlusion_stratum,97,4855,66.65391594330832,78.30709626796136
+original_cuda,cxtrack,KITTI,Cyclist,none reported,occlusion_stratum,5,194,71.89494354442807,92.24349533627884
+original_cuda,cxtrack,KITTI,Cyclist,occlusion present,occlusion_stratum,3,114,74.64494569757727,92.3141186299081
+original_cuda,cxtrack,KITTI,Pedestrian,none reported,occlusion_stratum,6,531,70.6842435655995,93.12169312169313
+original_cuda,cxtrack,KITTI,Pedestrian,occlusion present,occlusion_stratum,56,5557,62.42576929998201,84.49488847185447
+original_cuda,cxtrack,KITTI,Van,occlusion present,occlusion_stratum,15,1247,59.38442738763508,70.42425631038303
+original_cuda,m2track,KITTI,Car,none reported,occlusion_stratum,7,1486,66.91020957508172,77.1550342882779
+original_cuda,m2track,KITTI,Car,occlusion present,occlusion_stratum,97,4855,66.34691775783436,79.99313422588396
+original_cuda,m2track,KITTI,Pedestrian,none reported,occlusion_stratum,6,531,67.11505694556543,91.12187247780466
+original_cuda,m2track,KITTI,Pedestrian,occlusion present,occlusion_stratum,56,5557,57.73670274300111,84.48631927127519
+original_cuda,m2track,nuScenes,Car,not annotated,occlusion_stratum,60,1728,45.2932098765432,51.60383597883598
+original_cuda,stnet,KITTI,Car,none reported,occlusion_stratum,7,1486,70.31660578093957,77.95936678843812
+original_cuda,stnet,KITTI,Car,occlusion present,occlusion_stratum,97,4855,65.32489823941937,75.99627286547988
+original_cuda,stnet,KITTI,Cyclist,none reported,occlusion_stratum,5,194,68.77761413843888,91.16347569955816
+original_cuda,stnet,KITTI,Cyclist,occlusion present,occlusion_stratum,3,114,74.01837928153718,92.27234753550542
+original_cuda,stnet,KITTI,Pedestrian,none reported,occlusion_stratum,6,531,56.55994978028877,84.4587929333692
+original_cuda,stnet,KITTI,Pedestrian,occlusion present,occlusion_stratum,56,5557,47.20601215112643,71.1903476524675
+original_cuda,stnet,KITTI,Van,occlusion present,occlusion_stratum,15,1247,54.133730476954206,64.2227059227861
+original_cuda,trackany,KITTI,Car,none reported,occlusion_stratum,7,1486,79.24117156956996,90.02114977888868
+original_cuda,trackany,KITTI,Car,occlusion present,occlusion_stratum,97,4855,70.07895640233436,81.43298514050315
+original_cuda,trackany,KITTI,Cyclist,none reported,occlusion_stratum,5,194,73.29405989199803,91.899852724595
+original_cuda,trackany,KITTI,Cyclist,occlusion present,occlusion_stratum,3,114,73.97660818713453,91.93817878028405
+original_cuda,trackany,KITTI,Pedestrian,none reported,occlusion_stratum,6,531,66.52318177741905,91.45368128418976
+original_cuda,trackany,KITTI,Pedestrian,occlusion present,occlusion_stratum,56,5557,57.55075109043077,82.70649631095915
+original_cuda,trackany,KITTI,Van,occlusion present,occlusion_stratum,15,1247,68.68675296903044,80.93328750906939
+original_cuda,trackany,nuScenes,Car,not annotated,occlusion_stratum,60,1728,49.36893738977073,54.34854497354496
+pytorch_fallback,bat,KITTI,Car,none reported,occlusion_stratum,7,1486,58.32852656540409,70.16919823110939
+pytorch_fallback,bat,KITTI,Car,occlusion present,occlusion_stratum,97,4855,59.0760629689569,70.66156637732333
+pytorch_fallback,bat,nuScenes,Car,not annotated,occlusion_stratum,46,1370,27.01077511296489,26.812652068126518
+pytorch_fallback,cxtrack,KITTI,Car,none reported,occlusion_stratum,7,1486,71.73300006409023,83.95821316413509
+pytorch_fallback,cxtrack,KITTI,Car,occlusion present,occlusion_stratum,97,4855,66.65391594330832,78.30709626796136
+pytorch_fallback,cxtrack,KITTI,Cyclist,none reported,occlusion_stratum,5,194,71.89494354442807,92.24349533627884
+pytorch_fallback,cxtrack,KITTI,Cyclist,occlusion present,occlusion_stratum,3,114,74.64494569757727,92.3141186299081
+pytorch_fallback,cxtrack,KITTI,Pedestrian,none reported,occlusion_stratum,6,531,70.6842435655995,93.12169312169313
+pytorch_fallback,cxtrack,KITTI,Pedestrian,occlusion present,occlusion_stratum,56,5557,62.42576929998201,84.49488847185447
+pytorch_fallback,cxtrack,KITTI,Van,occlusion present,occlusion_stratum,15,1247,59.38442738763508,70.42425631038303
+pytorch_fallback,m2track,KITTI,Car,none reported,occlusion_stratum,7,1486,66.91020957508172,77.1550342882779
+pytorch_fallback,m2track,KITTI,Car,occlusion present,occlusion_stratum,97,4855,66.34691775783436,79.99313422588396
+pytorch_fallback,m2track,KITTI,Pedestrian,none reported,occlusion_stratum,6,531,67.11505694556543,91.12187247780466
+pytorch_fallback,m2track,KITTI,Pedestrian,occlusion present,occlusion_stratum,56,5557,57.73670274300111,84.48631927127519
+pytorch_fallback,m2track,nuScenes,Car,not annotated,occlusion_stratum,46,1370,43.10740354535975,48.06047966631908
+pytorch_fallback,stnet,KITTI,Car,none reported,occlusion_stratum,7,1486,78.56822405947572,88.8098442607191
+pytorch_fallback,stnet,KITTI,Car,occlusion present,occlusion_stratum,97,4855,65.21210337894169,75.80795448972587
+pytorch_fallback,stnet,KITTI,Cyclist,none reported,occlusion_stratum,5,194,69.12125675012273,91.38438880706921
+pytorch_fallback,stnet,KITTI,Cyclist,occlusion present,occlusion_stratum,3,114,73.5171261487051,92.1470342522974
+pytorch_fallback,stnet,KITTI,Pedestrian,none reported,occlusion_stratum,6,531,61.35772576450543,89.0592771948704
+pytorch_fallback,stnet,KITTI,Pedestrian,occlusion present,occlusion_stratum,56,5557,45.60357164280144,69.11488727216637
+pytorch_fallback,stnet,KITTI,Van,occlusion present,occlusion_stratum,15,1247,54.12227441096728,64.21888723412378
+pytorch_fallback,trackany,KITTI,Car,none reported,occlusion_stratum,7,1486,79.24117156956996,90.02114977888868
+pytorch_fallback,trackany,KITTI,Car,occlusion present,occlusion_stratum,97,4855,70.07895640233436,81.43298514050315
+pytorch_fallback,trackany,KITTI,Cyclist,none reported,occlusion_stratum,5,194,73.29405989199803,91.899852724595
+pytorch_fallback,trackany,KITTI,Cyclist,occlusion present,occlusion_stratum,3,114,73.97660818713453,91.93817878028405
+pytorch_fallback,trackany,KITTI,Pedestrian,none reported,occlusion_stratum,6,531,66.52318177741905,91.45368128418976
+pytorch_fallback,trackany,KITTI,Pedestrian,occlusion present,occlusion_stratum,56,5557,57.55075109043077,82.70649631095915
+pytorch_fallback,trackany,KITTI,Van,occlusion present,occlusion_stratum,15,1247,68.68675296903044,80.93328750906939
+pytorch_fallback,trackany,nuScenes,Car,not annotated,occlusion_stratum,46,1370,46.027111574556834,51.035801181786574

@@ -1,0 +1,5 @@
+pyquaternion>=0.9.9
+PyYAML>=6.0
+easydict>=1.9
+# Install a platform-appropriate PyTorch build separately.
+# Third-party trackers may require additional packages listed by their own repositories.

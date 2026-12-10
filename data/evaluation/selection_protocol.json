@@ -1,0 +1,5 @@
+{
+  "kitti": "all contiguous tracklets with at least 10 annotated frames in standard test scenes 0019/0020",
+  "nuscenes": "60 Car tracklets, up to six per scene, round-robin across length/distance/motion strata with SHA256 seed 20261209",
+  "note": "nuScenes is reported as the dataset name; only the locally available annotated sequences are evaluated and counts are disclosed."
+}
